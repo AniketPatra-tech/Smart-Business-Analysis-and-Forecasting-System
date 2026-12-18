@@ -1509,3 +1509,13 @@
 .profile > span {
   margin-left: 4px;
 }
+.upload-csv-btn {
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #6366f1, #7c3aed);
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
